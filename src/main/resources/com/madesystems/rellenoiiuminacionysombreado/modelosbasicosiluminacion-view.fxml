@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ColorPicker?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400" prefWidth="600" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.madesystems.rellenoiiuminacionysombreado.controller.ModelosBasicosIluminacionController">
+
+    <children>
+        <Pane fx:id="paneFigura" layoutX="20" layoutY="20" prefHeight="320" prefWidth="560" style="-fx-background-color: white; -fx-border-color: black;" />
+
+        <HBox alignment="CENTER" layoutX="20" layoutY="350" prefWidth="560" spacing="10" style="-fx-padding: 10;">
+            <children>
+                <Button defaultButton="true" onAction="#onMostrarFigura" text="Mostrar Figura">
+               <font>
+                  <Font name="Arial Rounded MT Bold" size="13.0" />
+               </font></Button>
+                <Button defaultButton="true" onAction="#onRotar" text="Rotar / Pausar">
+               <font>
+                  <Font name="Arial Rounded MT Bold" size="13.0" />
+               </font></Button>
+                <ColorPicker fx:id="colorPicker" onAction="#onCambiarColor" />
+                <Button defaultButton="true" onAction="#onVolverMenu" text="Volver Al Menú">
+               <font>
+                  <Font name="Arial Rounded MT Bold" size="13.0" />
+               </font></Button>
+            </children>
+        </HBox>
+    </children>
+</AnchorPane>

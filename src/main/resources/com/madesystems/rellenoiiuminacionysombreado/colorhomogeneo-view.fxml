@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.madesystems.rellenoiiuminacionysombreado.controller.ColorHomogeneoController">
+   <children>
+      <Pane fx:id="paneFigura" layoutX="51.0" layoutY="20.0" prefHeight="245.0" prefWidth="497.0" />
+      <Button fx:id="btnMostrar" defaultButton="true" layoutX="32.0" layoutY="321.0" mnemonicParsing="false" onAction="#onMostrar" text="Mostrar Figura">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="13.0" />
+         </font></Button>
+      <Button fx:id="btnRotar" defaultButton="true" layoutX="155.0" layoutY="321.0" mnemonicParsing="false" onAction="#onRotar" text="Rotar">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="13.0" />
+         </font></Button>
+      <Button fx:id="btnVolver" defaultButton="true" layoutX="452.0" layoutY="321.0" mnemonicParsing="false" onAction="#onVolver" text="Volver al menú">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="13.0" />
+         </font></Button>
+      <Button fx:id="btnCambiarColor" defaultButton="true" layoutX="219.0" layoutY="321.0" mnemonicParsing="false" onAction="#onCambiarColor" text="Cambiar color">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="13.0" />
+         </font></Button>
+   </children>
+</AnchorPane>

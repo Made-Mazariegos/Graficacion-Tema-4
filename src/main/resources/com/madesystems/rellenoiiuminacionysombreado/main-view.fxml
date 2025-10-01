@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="622.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.madesystems.rellenoiiuminacionysombreado.controller.MainController">
+    <children>
+        <Button defaultButton="true" layoutX="93.0" layoutY="44.0" mnemonicParsing="false" text=". RELLENO, ILUMINACION Y SOMBREADO" textFill="#2e1b8f">
+            <font>
+                <Font name="Arial Narrow" size="24.0" />
+            </font>
+        </Button>
+        <Button fx:id="btnColorHomogeneo" defaultButton="true" layoutX="58.0" layoutY="188.0" mnemonicParsing="false" onAction="#onColorHomogeneo" text="Color Homogéneo" textAlignment="JUSTIFY" textFill="#f5251a">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="13.0" />
+         </font></Button>
+        <Button fx:id="btnColorDegradado" defaultButton="true" layoutX="60.0" layoutY="239.0" mnemonicParsing="false" onAction="#onColorDegradado" text="Color Degradado" textFill="#f80f0f">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="13.0" />
+         </font></Button>
+        <Button fx:id="btnMaterialTextura" defaultButton="true" layoutX="58.0" layoutY="294.0" mnemonicParsing="false" onAction="#onMaterialTextura" text="Material y Textura" textFill="#f82424">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="13.0" />
+         </font></Button>
+        <Button fx:id="btnModelosBasicosDeIIuminacion" defaultButton="true" layoutX="248.0" layoutY="188.0" mnemonicParsing="false" onAction="#onModelosBasicosDeIIuminacion" prefHeight="25.0" prefWidth="157.0" text="Modelos Básicos de Iluminación" textFill="#ee1616">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="13.0" />
+         </font></Button>
+        <Button fx:id="btnGouraud" defaultButton="true" layoutX="468.0" layoutY="189.0" mnemonicParsing="false" onAction="#onGouraud" text="Gouraud" textFill="#ff2121">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="13.0" />
+         </font></Button>
+        <Button fx:id="btnPhong" defaultButton="true" layoutX="476.0" layoutY="251.0" mnemonicParsing="false" onAction="#onPhong" text="Phong" textFill="#ff1a1a">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="13.0" />
+         </font></Button>
+      <Button layoutX="56.0" layoutY="135.0" mnemonicParsing="false" text="Relleno De Polígonos">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="12.0" />
+         </font>
+      </Button>
+      <Button layoutX="431.0" layoutY="132.0" mnemonicParsing="false" text="Técnicas De Sombreado">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="12.0" />
+         </font>
+      </Button>
+
+    </children>
+</AnchorPane>
